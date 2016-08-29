@@ -1,11 +1,13 @@
 Welcome to the jquery_toggle wiki!
 
 DEMO:
-
-<asp:CheckBox ID="NewsletterWelcomeCheckBox" CssClass="newsletter" runat="server" />
-<script src="(path)/jquery-1.10.2.min.js" type="text/javascript"></script>
-<script src="(path)/bootstrap.min.js" type="text/javascript"></script>
-<script src="(path)/toggle.js" type="text/javascript"></script>
+# ASP Page
+<asp:CheckBox ID="NewsletterWelcomeCheckBox" CssClass="newsletter" runat="server" /><br/>
+# Script Requirements
+<script src="(path)/jquery-1.10.2.min.js" type="text/javascript"></script><br/>
+<script src="(path)/bootstrap.min.js" type="text/javascript"></script><br/>
+<script src="(path)/toggle.js" type="text/javascript"></script><br/>
+# Call Function
 <script type="text/javascript">
 $('.newsletter').toggleButton();
 </script>
